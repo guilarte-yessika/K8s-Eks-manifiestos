@@ -22,7 +22,7 @@ spec:
 
       - name: frontend
 
-        image: yguilarte/mi-frontend:latest
+        image: yguilarte/mi-frontend:v2
 
         imagePullPolicy: Always
 
