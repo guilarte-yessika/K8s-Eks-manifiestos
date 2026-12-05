@@ -20,12 +20,14 @@ kubectl apply -f backend-service.yaml
 kubectl apply -f frontend-deployment.yaml
 kubectl apply -f frontend-service.yaml
 
----- Validaciones:
-
+#  Validaciones:
+## Verificación de Deployments: Este comando permite visualizar los Deployments desplegados dentro del namespace fintech.
 kubectl get deployments -n fintech
 
+## Verificación de Pods: Este comando muestra los Pods creados a partir de cada Deployment.
 kubectl get pods -n fintech
 
+## Verificación de Servicios: Este comando permite listar los servicios Kubernetes definidos para la aplicación.
 kubectl get svc -n fintech
 
 kubectl get pvc -n fintech
