@@ -31,9 +31,8 @@ kubectl get pods -n fintech
 
 ## Verificación de Servicios: 
       Este comando permite listar los servicios Kubernetes definidos para la aplicación.
+      
 kubectl get svc -n fintech
-
-kubectl get pvc -n fintech
 
 kubectl get configmap -n fintech
 
