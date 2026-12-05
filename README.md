@@ -1,22 +1,22 @@
-##  Despliegue
-# Crear namespace
+#  Despliegue
+## Crear namespace
 kubectl apply -f namespace.yaml
 
-# Crear configuración
+## Crear configuración
 kubectl apply -f configmap.yaml
 
-# Crear credenciales
+## Crear credenciales
 kubectl apply -f mongodb-secret.yaml
 
-# Crear base de datos
+## Crear base de datos
 kubectl apply -f mongodb-deployment.yaml
 kubectl apply -f mongodb-service.yaml
 
-# Crear API
+## Crear API
 kubectl apply -f backend-deployment.yaml
 kubectl apply -f backend-service.yaml
 
-# Crear Frontend
+## Crear Frontend
 kubectl apply -f frontend-deployment.yaml
 kubectl apply -f frontend-service.yaml
 
