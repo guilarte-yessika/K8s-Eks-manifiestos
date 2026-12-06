@@ -37,6 +37,18 @@ spec:
               name: backend-config
               key: PORT
 
+        - name: MONGO_USER
+          valueFrom:
+            secretKeyRef:
+              name: mongodb-secret
+              key: MONGO_USER
+
+        - name: MONGO_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: mongodb-secret
+              key: MONGO_PASSWORD
+
         - name: MONGO_URI
           value: mongodb://mongodb:27017/mern_todo
 
